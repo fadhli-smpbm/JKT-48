@@ -4,13 +4,13 @@ program hanapascal;
 
 uses
   SysUtils, Classes,
-  uError, uLexer, uParser, uVM, uCodegen, uImport;
+  uEror, uLexer, uParser, uVM, uCodegen, uImport;
 
 var
   Kode: string;
-  SL: TStringList;
+//SL: TStringList;
   NamaFile: string;
-  Mode: string;
+//Mode: string;
 
 function BacaFile(FN: string): string;
 var L: TStringList;
