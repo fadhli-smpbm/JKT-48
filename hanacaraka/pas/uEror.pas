@@ -1,4 +1,4 @@
-unit uError;
+unit uEror;
 
 {$mode objfpc}{$H+}
 
